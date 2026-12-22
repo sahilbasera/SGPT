@@ -2,7 +2,7 @@
 
 SGPT is a **122.7M-parameter decoder-only language model** I trained from scratch on **500M English FineWeb-Edu tokens** using a single rented RTX 4090. This repo contains the model, data preparation, training, text generation, and evaluation code. The checkpoint is a base model that continues a text prompt.
 
-[Hugging Face model card](https://huggingface.co/sahilbasera/SahilGPT-122M-Base) · [Download the 500M checkpoint (491 MB)](https://huggingface.co/sahilbasera/SahilGPT-122M-Base/resolve/main/sgpt-500m-base.weights.pt?download=true)
+[Hugging Face model card](https://huggingface.co/sahilbasera/SGPT-122M-Base) · [Download the 500M checkpoint (491 MB)](https://huggingface.co/sahilbasera/SGPT-122M-Base/resolve/main/sgpt-500m-base.weights.pt?download=true)
 
 [Model specs](#model-specs) · [Training results](#training-results) · [Repo structure](#repo-structure) · [Quickstart](#quickstart) · [Reproduce pretraining](#reproduce-pretraining)
 
@@ -85,7 +85,7 @@ python -m tokenizer.download
 
 ### 2. Download the checkpoint
 
-The 500M base model weights are hosted on Hugging Face. Download the file and save it as `checkpoints/sgpt-500m-base.weights.pt` inside this repo. Create the `checkpoints/` directory if needed. If you keep the file elsewhere, pass its path to `--checkpoint`. [Download the weights (491 MB)](https://huggingface.co/sahilbasera/SahilGPT-122M-Base/resolve/main/sgpt-500m-base.weights.pt?download=true)
+The 500M base model weights are hosted on Hugging Face. Download the file and save it as `checkpoints/sgpt-500m-base.weights.pt` inside this repo. Create the `checkpoints/` directory if needed. If you keep the file elsewhere, pass its path to `--checkpoint`. [Download the weights (491 MB)](https://huggingface.co/sahilbasera/SGPT-122M-Base/resolve/main/sgpt-500m-base.weights.pt?download=true)
 
 ### 3. Generate text and run the eval
 
