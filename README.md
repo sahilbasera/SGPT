@@ -25,10 +25,8 @@ SGPT is a **122.7M-parameter decoder-only language model** I trained from scratc
 | Effective batch | One 2,048-token block per microbatch, up to 16 microbatches (32,768 token positions) per optimizer update |
 | Hardware and precision | One NVIDIA RTX 4090 on Runpod, BF16 mixed precision |
 | Recorded training time | ~38 min to 100M, then ~2 hr 24 min to 500M, about **3 hr 2 min** total |
-| Estimated compute cost | **~$2.73** at $0.90/hr for the recorded training time |
-| Final checkpoint file | ~491 MB for the 500M weights, model config, and step metadata |
 
-The cost estimate covers the two training stages. It excludes storage, idle Pod time, data preparation, and earlier experiments. The tokenizer and training data come from pinned revisions. [Tokenizer manifest](tokenizer/smollm2/download_manifest.json) · [FineWeb-Edu source](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu/tree/87f09149ef4734204d70ed1d046ddc9ca3f2b8f9/sample/10BT)
+The tokenizer and training data come from pinned revisions. [Tokenizer manifest](tokenizer/smollm2/download_manifest.json) · [FineWeb-Edu source](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu/tree/87f09149ef4734204d70ed1d046ddc9ca3f2b8f9/sample/10BT)
 
 ## Training results
 
