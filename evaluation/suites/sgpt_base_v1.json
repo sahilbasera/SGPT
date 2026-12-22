@@ -1,0 +1,65 @@
+{
+  "name": "sgpt-base-v1",
+  "generation": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 40,
+    "max_new_tokens": 36
+  },
+  "free_form": [
+    {"id": "earth-orbit", "prompt": "The Earth orbits around the"},
+    {"id": "photosynthesis", "prompt": "Photosynthesis is the process by which plants"},
+    {"id": "moon-phases", "prompt": "The Moon appears to change shape over the course of a month because"},
+    {"id": "make-tea", "prompt": "To make a cup of tea, first"}
+  ],
+  "scored": [
+    {
+      "id": "magnets",
+      "prompt": "Opposite poles of two magnets",
+      "choices": [" repel each other", " attract each other"],
+      "correct_index": 1
+    },
+    {
+      "id": "water-freezing",
+      "prompt": "At standard atmospheric pressure, pure water freezes at",
+      "choices": [" zero degrees Celsius", " zero degrees Fahrenheit"],
+      "correct_index": 0
+    },
+    {
+      "id": "triangle",
+      "prompt": "A triangle has",
+      "choices": [" four sides", " three sides"],
+      "correct_index": 1
+    },
+    {
+      "id": "apples",
+      "prompt": "If you have three apples and buy two more, you have",
+      "choices": [" five apples", " six apples"],
+      "correct_index": 0
+    },
+    {
+      "id": "animal-diets",
+      "prompt": "An animal that eats both plants and meat is called",
+      "choices": [" an herbivore", " an omnivore"],
+      "correct_index": 1
+    },
+    {
+      "id": "grammar-subject",
+      "prompt": "In the sentence \"The dogs bark loudly,\" the subject is",
+      "choices": [" the dogs", " the bark"],
+      "correct_index": 0
+    },
+    {
+      "id": "python-tuples",
+      "prompt": "In Python, tuples are",
+      "choices": [" mutable", " immutable"],
+      "correct_index": 1
+    },
+    {
+      "id": "evaporation",
+      "prompt": "When liquid water turns into water vapor below its boiling point, the process is called",
+      "choices": [" evaporation", " condensation"],
+      "correct_index": 0
+    }
+  ]
+}

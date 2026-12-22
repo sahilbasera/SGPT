@@ -1,0 +1,167 @@
+{
+  "name": "sgpt-base-v2",
+  "extends": "sgpt-base-v1",
+  "short_answer": {"max_new_tokens": 8},
+  "scored": [
+    {
+      "id": "add-8-7", "category": "arithmetic", "difficulty": "easy",
+      "prompt": "8 + 7 =",
+      "choices": [" 14", " 15"], "correct_index": 1, "aliases": ["fifteen"]
+    },
+    {
+      "id": "subtract-14-6", "category": "arithmetic", "difficulty": "easy",
+      "prompt": "14 - 6 =",
+      "choices": [" 8", " 9"], "correct_index": 0, "aliases": ["eight"]
+    },
+    {
+      "id": "multiply-4-6", "category": "arithmetic", "difficulty": "easy",
+      "prompt": "4 * 6 =",
+      "choices": [" 20", " 24"], "correct_index": 1, "aliases": ["twenty-four", "twenty four"]
+    },
+    {
+      "id": "divide-18-3", "category": "arithmetic", "difficulty": "easy",
+      "prompt": "18 / 3 =",
+      "choices": [" 6", " 9"], "correct_index": 0, "aliases": ["six"]
+    },
+    {
+      "id": "pencil-count", "category": "arithmetic", "difficulty": "medium",
+      "prompt": "A box held 12 pencils. Four were removed, then seven were added. The number of pencils now is",
+      "choices": [" 15", " 19"], "correct_index": 0, "aliases": ["fifteen", "15 pencils", "fifteen pencils"]
+    },
+    {
+      "id": "marble-count", "category": "arithmetic", "difficulty": "medium",
+      "prompt": "Each of 4 bags holds 6 marbles. After giving away 5 marbles, the number left is",
+      "choices": [" 17", " 19"], "correct_index": 1, "aliases": ["nineteen", "19 marbles", "nineteen marbles"]
+    },
+    {
+      "id": "fraction-of-20", "category": "arithmetic", "difficulty": "medium",
+      "prompt": "Three quarters of 20 is",
+      "choices": [" 15", " 16"], "correct_index": 0, "aliases": ["fifteen"]
+    },
+    {
+      "id": "operation-order", "category": "arithmetic", "difficulty": "medium",
+      "prompt": "3 + 4 * 2 =",
+      "choices": [" 14", " 11"], "correct_index": 1, "aliases": ["eleven"]
+    },
+    {
+      "id": "tallest-person", "category": "logic", "difficulty": "easy",
+      "prompt": "Lea is taller than Sam. Sam is taller than Jo. The tallest is",
+      "choices": [" Jo", " Lea"], "correct_index": 1
+    },
+    {
+      "id": "last-arrival", "category": "logic", "difficulty": "easy",
+      "prompt": "Mina arrived before Kai. Kai arrived before Noor. The last to arrive was",
+      "choices": [" Noor", " Mina"], "correct_index": 0
+    },
+    {
+      "id": "even-number-pattern", "category": "logic", "difficulty": "easy",
+      "prompt": "The pattern is 2, 4, 6, 8. If it keeps increasing by the same amount, the next number is",
+      "choices": [" 9", " 10"], "correct_index": 1, "aliases": ["ten"]
+    },
+    {
+      "id": "block-underneath", "category": "logic", "difficulty": "easy",
+      "prompt": "The red block is above the blue block. The block underneath is",
+      "choices": [" blue", " red"], "correct_index": 0, "aliases": ["the blue block"]
+    },
+    {
+      "id": "key-by-elimination", "category": "logic", "difficulty": "medium",
+      "prompt": "The key is in either the blue box or the green box. The blue box is empty. The key is in the",
+      "choices": [" green box", " blue box"], "correct_index": 0, "aliases": ["green"]
+    },
+    {
+      "id": "cardinal-turns", "category": "logic", "difficulty": "medium",
+      "prompt": "Starting north, you turn right, then turn right again. You now face",
+      "choices": [" east", " south"], "correct_index": 1
+    },
+    {
+      "id": "spoon-material", "category": "logic", "difficulty": "medium",
+      "prompt": "Every object in the drawer is metal. The spoon is in the drawer. Therefore, the spoon is",
+      "choices": [" metal", " plastic"], "correct_index": 0, "aliases": ["made of metal", "metallic"]
+    },
+    {
+      "id": "middle-seat", "category": "logic", "difficulty": "medium",
+      "prompt": "Ava sits to the left of Ben. Cara sits to the right of Ben. The person in the middle is",
+      "choices": [" Ava", " Ben"], "correct_index": 1
+    },
+    {
+      "id": "closest-star", "category": "facts", "difficulty": "easy",
+      "prompt": "The closest star to Earth is the",
+      "choices": [" Moon", " Sun"], "correct_index": 1
+    },
+    {
+      "id": "heart-pumps", "category": "facts", "difficulty": "easy",
+      "prompt": "The liquid that the heart pumps is called",
+      "choices": [" blood", " saliva"], "correct_index": 0
+    },
+    {
+      "id": "thermometer", "category": "facts", "difficulty": "easy",
+      "prompt": "A thermometer measures",
+      "choices": [" length", " temperature"], "correct_index": 1
+    },
+    {
+      "id": "largest-planet", "category": "facts", "difficulty": "easy",
+      "prompt": "The largest planet in the Solar System is",
+      "choices": [" Jupiter", " Mars"], "correct_index": 0
+    },
+    {
+      "id": "atmosphere-gas", "category": "facts", "difficulty": "medium",
+      "prompt": "The most abundant gas in Earth's atmosphere is",
+      "choices": [" nitrogen", " oxygen"], "correct_index": 0, "aliases": ["N2"]
+    },
+    {
+      "id": "photosynthesis-oxygen-source", "category": "facts", "difficulty": "medium",
+      "prompt": "The oxygen released by plants during photosynthesis comes from splitting molecules of",
+      "choices": [" carbon dioxide", " water"], "correct_index": 1, "aliases": ["H2O"]
+    },
+    {
+      "id": "clouds-condensation", "category": "facts", "difficulty": "medium",
+      "prompt": "In the water cycle, clouds form when water vapor undergoes",
+      "choices": [" condensation", " evaporation"], "correct_index": 0
+    },
+    {
+      "id": "moon-orbit-force", "category": "facts", "difficulty": "medium",
+      "prompt": "The force that keeps the Moon in orbit around Earth is",
+      "choices": [" magnetism", " gravity"], "correct_index": 1, "aliases": ["gravitational attraction"]
+    },
+    {
+      "id": "keys-location", "category": "reading", "difficulty": "easy",
+      "prompt": "Nora put her keys in a drawer before leaving. She left the keys in the",
+      "choices": [" bag", " drawer"], "correct_index": 1
+    },
+    {
+      "id": "pen-owner", "category": "reading", "difficulty": "easy",
+      "prompt": "Iris borrowed a pen from Omar. The pen belongs to",
+      "choices": [" Omar", " Iris"], "correct_index": 0
+    },
+    {
+      "id": "shop-closed", "category": "reading", "difficulty": "easy",
+      "prompt": "The sign reads \"Closed on Mondays.\" The day the shop is closed is",
+      "choices": [" Tuesday", " Monday"], "correct_index": 1, "aliases": ["Mondays"]
+    },
+    {
+      "id": "bowl-contents", "category": "reading", "difficulty": "easy",
+      "prompt": "Maya filled a cup with juice and a bowl with soup. The bowl contains",
+      "choices": [" soup", " juice"], "correct_index": 0
+    },
+    {
+      "id": "reason-for-jacket", "category": "reading", "difficulty": "medium",
+      "prompt": "Jon brought a jacket because the forecast called for snow, but the sky cleared by noon. Jon brought the jacket because he expected",
+      "choices": [" snow", " sunshine"], "correct_index": 0, "aliases": ["it to snow"]
+    },
+    {
+      "id": "before-lunch", "category": "reading", "difficulty": "medium",
+      "prompt": "Lena went to the library after lunch. Before lunch she stopped at the bakery. Of the two places, Lena visited the",
+      "choices": [" library first", " bakery first"], "correct_index": 1, "aliases": ["bakery"]
+    },
+    {
+      "id": "rain-plan", "category": "reading", "difficulty": "medium",
+      "prompt": "Devin said he would take the bus unless the rain stopped. The rain continued. Devin planned to take the",
+      "choices": [" bus", " train"], "correct_index": 0
+    },
+    {
+      "id": "ticket-availability", "category": "reading", "difficulty": "medium",
+      "prompt": "By noon there were no tickets left. Kai arrived at 1 p.m. When Kai arrived, the event was",
+      "choices": [" still selling tickets", " sold out"], "correct_index": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Downloaded tokenizer assets; retain source manifest for reproducibility.
+/tokenizer/smollm2/*
+!/tokenizer/smollm2/download_manifest.json
+
+# Local environments and Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credentials
+s3_api_key.env
+.env
+.env.*
+!.env.example
+
+# Generated data and training artifacts
+/data/shards/
+/checkpoints/
+/outputs/
+/logs/
+/local_archive/
+*.pt
+*.pth
+*.safetensors
+*.npz

@@ -1,0 +1,1092 @@
+{
+  "suite": "sgpt-base-v2",
+  "suite_sha256": "2d381a858bc5755a4ea541eb7d4d585b30a67bbbfff89f1bf445ea75caab72d5",
+  "checkpoint": "checkpoints\\sgpt-500m-final.pt",
+  "step": 12208,
+  "generation": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 40,
+    "max_new_tokens": 36
+  },
+  "correct": 28,
+  "total": 40,
+  "scored": [
+    {
+      "id": "magnets",
+      "prompt": "Opposite poles of two magnets",
+      "choices": [
+        {
+          "text": " repel each other",
+          "mean_log_probability": -2.880608320236206
+        },
+        {
+          "text": " attract each other",
+          "mean_log_probability": -3.52466082572937
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 0,
+      "correct": false,
+      "correct_margin": -0.6440525054931641
+    },
+    {
+      "id": "water-freezing",
+      "prompt": "At standard atmospheric pressure, pure water freezes at",
+      "choices": [
+        {
+          "text": " zero degrees Celsius",
+          "mean_log_probability": -3.243708372116089
+        },
+        {
+          "text": " zero degrees Fahrenheit",
+          "mean_log_probability": -3.3730735778808594
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.1293652057647705
+    },
+    {
+      "id": "triangle",
+      "prompt": "A triangle has",
+      "choices": [
+        {
+          "text": " four sides",
+          "mean_log_probability": -2.2208364009857178
+        },
+        {
+          "text": " three sides",
+          "mean_log_probability": -1.9639527797698975
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 0.2568836212158203
+    },
+    {
+      "id": "apples",
+      "prompt": "If you have three apples and buy two more, you have",
+      "choices": [
+        {
+          "text": " five apples",
+          "mean_log_probability": -3.327874183654785
+        },
+        {
+          "text": " six apples",
+          "mean_log_probability": -3.9627788066864014
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.6349046230316162
+    },
+    {
+      "id": "animal-diets",
+      "prompt": "An animal that eats both plants and meat is called",
+      "choices": [
+        {
+          "text": " an herbivore",
+          "mean_log_probability": -2.1350619792938232
+        },
+        {
+          "text": " an omnivore",
+          "mean_log_probability": -2.06317400932312
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 0.07188796997070312
+    },
+    {
+      "id": "grammar-subject",
+      "prompt": "In the sentence \"The dogs bark loudly,\" the subject is",
+      "choices": [
+        {
+          "text": " the dogs",
+          "mean_log_probability": -5.308584690093994
+        },
+        {
+          "text": " the bark",
+          "mean_log_probability": -5.312311172485352
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.003726482391357422
+    },
+    {
+      "id": "python-tuples",
+      "prompt": "In Python, tuples are",
+      "choices": [
+        {
+          "text": " mutable",
+          "mean_log_probability": -5.318748950958252
+        },
+        {
+          "text": " immutable",
+          "mean_log_probability": -6.946900844573975
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 0,
+      "correct": false,
+      "correct_margin": -1.6281518936157227
+    },
+    {
+      "id": "evaporation",
+      "prompt": "When liquid water turns into water vapor below its boiling point, the process is called",
+      "choices": [
+        {
+          "text": " evaporation",
+          "mean_log_probability": -3.0856521129608154
+        },
+        {
+          "text": " condensation",
+          "mean_log_probability": -2.9320895671844482
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 1,
+      "correct": false,
+      "correct_margin": -0.1535625457763672
+    },
+    {
+      "id": "add-8-7",
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "prompt": "8 + 7 =",
+      "choices": [
+        {
+          "text": " 14",
+          "mean_log_probability": -1.7031558752059937
+        },
+        {
+          "text": " 15",
+          "mean_log_probability": -1.6161003112792969
+        }
+      ],
+      "correct_index": 1,
+      "aliases": [
+        "fifteen"
+      ],
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 0.08705556392669678,
+      "short_answer": {
+        "completion": " 1000000",
+        "parsed_answer": "1000000",
+        "correct": false
+      }
+    },
+    {
+      "id": "subtract-14-6",
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "prompt": "14 - 6 =",
+      "choices": [
+        {
+          "text": " 8",
+          "mean_log_probability": -1.848332166671753
+        },
+        {
+          "text": " 9",
+          "mean_log_probability": -2.093858480453491
+        }
+      ],
+      "correct_index": 0,
+      "aliases": [
+        "eight"
+      ],
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.24552631378173828,
+      "short_answer": {
+        "completion": " 1000000",
+        "parsed_answer": "1000000",
+        "correct": false
+      }
+    },
+    {
+      "id": "multiply-4-6",
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "prompt": "4 * 6 =",
+      "choices": [
+        {
+          "text": " 20",
+          "mean_log_probability": -1.8147608041763306
+        },
+        {
+          "text": " 24",
+          "mean_log_probability": -1.88443124294281
+        }
+      ],
+      "correct_index": 1,
+      "aliases": [
+        "twenty-four",
+        "twenty four"
+      ],
+      "selected_index": 0,
+      "correct": false,
+      "correct_margin": -0.06967043876647949,
+      "short_answer": {
+        "completion": " 1000000",
+        "parsed_answer": "1000000",
+        "correct": false
+      }
+    },
+    {
+      "id": "divide-18-3",
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "prompt": "18 / 3 =",
+      "choices": [
+        {
+          "text": " 6",
+          "mean_log_probability": -1.6585748195648193
+        },
+        {
+          "text": " 9",
+          "mean_log_probability": -2.0608794689178467
+        }
+      ],
+      "correct_index": 0,
+      "aliases": [
+        "six"
+      ],
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.40230464935302734,
+      "short_answer": {
+        "completion": " 18\n18 / ",
+        "parsed_answer": "18",
+        "correct": false
+      }
+    },
+    {
+      "id": "pencil-count",
+      "category": "arithmetic",
+      "difficulty": "medium",
+      "prompt": "A box held 12 pencils. Four were removed, then seven were added. The number of pencils now is",
+      "choices": [
+        {
+          "text": " 15",
+          "mean_log_probability": -1.4622153043746948
+        },
+        {
+          "text": " 19",
+          "mean_log_probability": -1.8478741645812988
+        }
+      ],
+      "correct_index": 0,
+      "aliases": [
+        "fifteen",
+        "15 pencils",
+        "fifteen pencils"
+      ],
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.385658860206604,
+      "short_answer": {
+        "completion": " 12.\nThe number of",
+        "parsed_answer": "12",
+        "correct": false
+      }
+    },
+    {
+      "id": "marble-count",
+      "category": "arithmetic",
+      "difficulty": "medium",
+      "prompt": "Each of 4 bags holds 6 marbles. After giving away 5 marbles, the number left is",
+      "choices": [
+        {
+          "text": " 17",
+          "mean_log_probability": -1.9596824645996094
+        },
+        {
+          "text": " 19",
+          "mean_log_probability": -2.0752575397491455
+        }
+      ],
+      "correct_index": 1,
+      "aliases": [
+        "nineteen",
+        "19 marbles",
+        "nineteen marbles"
+      ],
+      "selected_index": 0,
+      "correct": false,
+      "correct_margin": -0.11557507514953613,
+      "short_answer": {
+        "completion": " 10.\nThe number left",
+        "parsed_answer": "10",
+        "correct": false
+      }
+    },
+    {
+      "id": "fraction-of-20",
+      "category": "arithmetic",
+      "difficulty": "medium",
+      "prompt": "Three quarters of 20 is",
+      "choices": [
+        {
+          "text": " 15",
+          "mean_log_probability": -2.945788621902466
+        },
+        {
+          "text": " 16",
+          "mean_log_probability": -3.0406925678253174
+        }
+      ],
+      "correct_index": 0,
+      "aliases": [
+        "fifteen"
+      ],
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.09490394592285156,
+      "short_answer": {
+        "completion": " a 100-year-",
+        "parsed_answer": "a 100-year-",
+        "correct": false
+      }
+    },
+    {
+      "id": "operation-order",
+      "category": "arithmetic",
+      "difficulty": "medium",
+      "prompt": "3 + 4 * 2 =",
+      "choices": [
+        {
+          "text": " 14",
+          "mean_log_probability": -1.8195663690567017
+        },
+        {
+          "text": " 11",
+          "mean_log_probability": -1.5647344589233398
+        }
+      ],
+      "correct_index": 1,
+      "aliases": [
+        "eleven"
+      ],
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 0.2548319101333618,
+      "short_answer": {
+        "completion": " 1000000",
+        "parsed_answer": "1000000",
+        "correct": false
+      }
+    },
+    {
+      "id": "tallest-person",
+      "category": "logic",
+      "difficulty": "easy",
+      "prompt": "Lea is taller than Sam. Sam is taller than Jo. The tallest is",
+      "choices": [
+        {
+          "text": " Jo",
+          "mean_log_probability": -10.320961952209473
+        },
+        {
+          "text": " Lea",
+          "mean_log_probability": -3.368189811706543
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 6.95277214050293,
+      "short_answer": {
+        "completion": " 10 feet tall.\nThe",
+        "parsed_answer": "10 feet tall",
+        "correct": false
+      }
+    },
+    {
+      "id": "last-arrival",
+      "category": "logic",
+      "difficulty": "easy",
+      "prompt": "Mina arrived before Kai. Kai arrived before Noor. The last to arrive was",
+      "choices": [
+        {
+          "text": " Noor",
+          "mean_log_probability": -3.2553553581237793
+        },
+        {
+          "text": " Mina",
+          "mean_log_probability": -2.5621402263641357
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 1,
+      "correct": false,
+      "correct_margin": -0.6932151317596436,
+      "short_answer": {
+        "completion": " the 18th of August.",
+        "parsed_answer": "the 18th of august",
+        "correct": false
+      }
+    },
+    {
+      "id": "even-number-pattern",
+      "category": "logic",
+      "difficulty": "easy",
+      "prompt": "The pattern is 2, 4, 6, 8. If it keeps increasing by the same amount, the next number is",
+      "choices": [
+        {
+          "text": " 9",
+          "mean_log_probability": -2.5722174644470215
+        },
+        {
+          "text": " 10",
+          "mean_log_probability": -1.4491643905639648
+        }
+      ],
+      "correct_index": 1,
+      "aliases": [
+        "ten"
+      ],
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 1.1230530738830566,
+      "short_answer": {
+        "completion": " 1, 4, 6",
+        "parsed_answer": "1",
+        "correct": false
+      }
+    },
+    {
+      "id": "block-underneath",
+      "category": "logic",
+      "difficulty": "easy",
+      "prompt": "The red block is above the blue block. The block underneath is",
+      "choices": [
+        {
+          "text": " blue",
+          "mean_log_probability": -3.9677398204803467
+        },
+        {
+          "text": " red",
+          "mean_log_probability": -3.6651570796966553
+        }
+      ],
+      "correct_index": 0,
+      "aliases": [
+        "the blue block"
+      ],
+      "selected_index": 1,
+      "correct": false,
+      "correct_margin": -0.3025827407836914,
+      "short_answer": {
+        "completion": " the red block.\nThe red block",
+        "parsed_answer": "the red block",
+        "correct": false
+      }
+    },
+    {
+      "id": "key-by-elimination",
+      "category": "logic",
+      "difficulty": "medium",
+      "prompt": "The key is in either the blue box or the green box. The blue box is empty. The key is in the",
+      "choices": [
+        {
+          "text": " green box",
+          "mean_log_probability": -0.7637633681297302
+        },
+        {
+          "text": " blue box",
+          "mean_log_probability": -0.7104300856590271
+        }
+      ],
+      "correct_index": 0,
+      "aliases": [
+        "green"
+      ],
+      "selected_index": 1,
+      "correct": false,
+      "correct_margin": -0.053333282470703125,
+      "short_answer": {
+        "completion": " blue box.\nThe blue box is",
+        "parsed_answer": "blue box",
+        "correct": false
+      }
+    },
+    {
+      "id": "cardinal-turns",
+      "category": "logic",
+      "difficulty": "medium",
+      "prompt": "Starting north, you turn right, then turn right again. You now face",
+      "choices": [
+        {
+          "text": " east",
+          "mean_log_probability": -5.003701686859131
+        },
+        {
+          "text": " south",
+          "mean_log_probability": -4.058141231536865
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 0.9455604553222656,
+      "short_answer": {
+        "completion": " the same situation as before.\nThe",
+        "parsed_answer": "the same situation as before",
+        "correct": false
+      }
+    },
+    {
+      "id": "spoon-material",
+      "category": "logic",
+      "difficulty": "medium",
+      "prompt": "Every object in the drawer is metal. The spoon is in the drawer. Therefore, the spoon is",
+      "choices": [
+        {
+          "text": " metal",
+          "mean_log_probability": -6.655086517333984
+        },
+        {
+          "text": " plastic",
+          "mean_log_probability": -9.19199275970459
+        }
+      ],
+      "correct_index": 0,
+      "aliases": [
+        "made of metal",
+        "metallic"
+      ],
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 2.5369062423706055,
+      "short_answer": {
+        "completion": " in the drawer.\nThe spoon is",
+        "parsed_answer": "in the drawer",
+        "correct": false
+      }
+    },
+    {
+      "id": "middle-seat",
+      "category": "logic",
+      "difficulty": "medium",
+      "prompt": "Ava sits to the left of Ben. Cara sits to the right of Ben. The person in the middle is",
+      "choices": [
+        {
+          "text": " Ava",
+          "mean_log_probability": -5.3420538902282715
+        },
+        {
+          "text": " Ben",
+          "mean_log_probability": -3.2605326175689697
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 2.0815212726593018,
+      "short_answer": {
+        "completion": " the person in the middle.\nThe",
+        "parsed_answer": "the person in the middle",
+        "correct": false
+      }
+    },
+    {
+      "id": "closest-star",
+      "category": "facts",
+      "difficulty": "easy",
+      "prompt": "The closest star to Earth is the",
+      "choices": [
+        {
+          "text": " Moon",
+          "mean_log_probability": -5.486509323120117
+        },
+        {
+          "text": " Sun",
+          "mean_log_probability": -3.883114814758301
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 1.6033945083618164,
+      "short_answer": {
+        "completion": " Earth, and the closest star to Earth",
+        "parsed_answer": "earth",
+        "correct": false
+      }
+    },
+    {
+      "id": "heart-pumps",
+      "category": "facts",
+      "difficulty": "easy",
+      "prompt": "The liquid that the heart pumps is called",
+      "choices": [
+        {
+          "text": " blood",
+          "mean_log_probability": -3.307924270629883
+        },
+        {
+          "text": " saliva",
+          "mean_log_probability": -9.315328598022461
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 6.007404327392578,
+      "short_answer": {
+        "completion": " the heart. The heart pumps are the",
+        "parsed_answer": "the heart",
+        "correct": false
+      }
+    },
+    {
+      "id": "thermometer",
+      "category": "facts",
+      "difficulty": "easy",
+      "prompt": "A thermometer measures",
+      "choices": [
+        {
+          "text": " length",
+          "mean_log_probability": -9.232179641723633
+        },
+        {
+          "text": " temperature",
+          "mean_log_probability": -2.314570426940918
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 6.917609214782715,
+      "short_answer": {
+        "completion": " the temperature of the air in the air",
+        "parsed_answer": "the temperature of the air in the air",
+        "correct": false
+      }
+    },
+    {
+      "id": "largest-planet",
+      "category": "facts",
+      "difficulty": "easy",
+      "prompt": "The largest planet in the Solar System is",
+      "choices": [
+        {
+          "text": " Jupiter",
+          "mean_log_probability": -4.545311450958252
+        },
+        {
+          "text": " Mars",
+          "mean_log_probability": -4.79064416885376
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.2453327178955078,
+      "short_answer": {
+        "completion": " the Earth. It is the largest planet",
+        "parsed_answer": "the earth",
+        "correct": false
+      }
+    },
+    {
+      "id": "atmosphere-gas",
+      "category": "facts",
+      "difficulty": "medium",
+      "prompt": "The most abundant gas in Earth's atmosphere is",
+      "choices": [
+        {
+          "text": " nitrogen",
+          "mean_log_probability": -3.871143341064453
+        },
+        {
+          "text": " oxygen",
+          "mean_log_probability": -4.719408988952637
+        }
+      ],
+      "correct_index": 0,
+      "aliases": [
+        "N2"
+      ],
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.8482656478881836,
+      "short_answer": {
+        "completion": " the methane gas. The methane is a",
+        "parsed_answer": "the methane gas",
+        "correct": false
+      }
+    },
+    {
+      "id": "photosynthesis-oxygen-source",
+      "category": "facts",
+      "difficulty": "medium",
+      "prompt": "The oxygen released by plants during photosynthesis comes from splitting molecules of",
+      "choices": [
+        {
+          "text": " carbon dioxide",
+          "mean_log_probability": -1.198991060256958
+        },
+        {
+          "text": " water",
+          "mean_log_probability": -3.1002564430236816
+        }
+      ],
+      "correct_index": 1,
+      "aliases": [
+        "H2O"
+      ],
+      "selected_index": 0,
+      "correct": false,
+      "correct_margin": -1.9012653827667236,
+      "short_answer": {
+        "completion": " carbon dioxide and oxygen into oxygen. The",
+        "parsed_answer": "carbon dioxide and oxygen into oxygen",
+        "correct": false
+      }
+    },
+    {
+      "id": "clouds-condensation",
+      "category": "facts",
+      "difficulty": "medium",
+      "prompt": "In the water cycle, clouds form when water vapor undergoes",
+      "choices": [
+        {
+          "text": " condensation",
+          "mean_log_probability": -4.606165885925293
+        },
+        {
+          "text": " evaporation",
+          "mean_log_probability": -4.57928466796875
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 1,
+      "correct": false,
+      "correct_margin": -0.02688121795654297,
+      "short_answer": {
+        "completion": " a cycle of rapid cooling. This process",
+        "parsed_answer": "a cycle of rapid cooling",
+        "correct": false
+      }
+    },
+    {
+      "id": "moon-orbit-force",
+      "category": "facts",
+      "difficulty": "medium",
+      "prompt": "The force that keeps the Moon in orbit around Earth is",
+      "choices": [
+        {
+          "text": " magnetism",
+          "mean_log_probability": -10.869372367858887
+        },
+        {
+          "text": " gravity",
+          "mean_log_probability": -5.1034135818481445
+        }
+      ],
+      "correct_index": 1,
+      "aliases": [
+        "gravitational attraction"
+      ],
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 5.765958786010742,
+      "short_answer": {
+        "completion": " called the gravitational force. The gravitational force",
+        "parsed_answer": "called the gravitational force",
+        "correct": false
+      }
+    },
+    {
+      "id": "keys-location",
+      "category": "reading",
+      "difficulty": "easy",
+      "prompt": "Nora put her keys in a drawer before leaving. She left the keys in the",
+      "choices": [
+        {
+          "text": " bag",
+          "mean_log_probability": -6.784648895263672
+        },
+        {
+          "text": " drawer",
+          "mean_log_probability": -1.1369383335113525
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 5.647710561752319,
+      "short_answer": {
+        "completion": " drawer and left them in the drawer.",
+        "parsed_answer": "drawer and left them in the drawer",
+        "correct": false
+      }
+    },
+    {
+      "id": "pen-owner",
+      "category": "reading",
+      "difficulty": "easy",
+      "prompt": "Iris borrowed a pen from Omar. The pen belongs to",
+      "choices": [
+        {
+          "text": " Omar",
+          "mean_log_probability": -5.247623443603516
+        },
+        {
+          "text": " Iris",
+          "mean_log_probability": -12.748200416564941
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 7.500576972961426,
+      "short_answer": {
+        "completion": " the same family as the one I have",
+        "parsed_answer": "the same family as the one i have",
+        "correct": false
+      }
+    },
+    {
+      "id": "shop-closed",
+      "category": "reading",
+      "difficulty": "easy",
+      "prompt": "The sign reads \"Closed on Mondays.\" The day the shop is closed is",
+      "choices": [
+        {
+          "text": " Tuesday",
+          "mean_log_probability": -5.951426982879639
+        },
+        {
+          "text": " Monday",
+          "mean_log_probability": -4.369013786315918
+        }
+      ],
+      "correct_index": 1,
+      "aliases": [
+        "Mondays"
+      ],
+      "selected_index": 1,
+      "correct": true,
+      "correct_margin": 1.5824131965637207,
+      "short_answer": {
+        "completion": " the day the shop is closed.\n",
+        "parsed_answer": "the day the shop is closed",
+        "correct": false
+      }
+    },
+    {
+      "id": "bowl-contents",
+      "category": "reading",
+      "difficulty": "easy",
+      "prompt": "Maya filled a cup with juice and a bowl with soup. The bowl contains",
+      "choices": [
+        {
+          "text": " soup",
+          "mean_log_probability": -5.6052680015563965
+        },
+        {
+          "text": " juice",
+          "mean_log_probability": -5.712025165557861
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 0.10675716400146484,
+      "short_answer": {
+        "completion": " a mixture of water and a mixture of",
+        "parsed_answer": "a mixture of water and a mixture of",
+        "correct": false
+      }
+    },
+    {
+      "id": "reason-for-jacket",
+      "category": "reading",
+      "difficulty": "medium",
+      "prompt": "Jon brought a jacket because the forecast called for snow, but the sky cleared by noon. Jon brought the jacket because he expected",
+      "choices": [
+        {
+          "text": " snow",
+          "mean_log_probability": -3.691579818725586
+        },
+        {
+          "text": " sunshine",
+          "mean_log_probability": -6.229203224182129
+        }
+      ],
+      "correct_index": 0,
+      "aliases": [
+        "it to snow"
+      ],
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 2.537623405456543,
+      "short_answer": {
+        "completion": " it to be a good night.\n",
+        "parsed_answer": "it to be a good night",
+        "correct": false
+      }
+    },
+    {
+      "id": "before-lunch",
+      "category": "reading",
+      "difficulty": "medium",
+      "prompt": "Lena went to the library after lunch. Before lunch she stopped at the bakery. Of the two places, Lena visited the",
+      "choices": [
+        {
+          "text": " library first",
+          "mean_log_probability": -3.466665267944336
+        },
+        {
+          "text": " bakery first",
+          "mean_log_probability": -5.253762245178223
+        }
+      ],
+      "correct_index": 1,
+      "aliases": [
+        "bakery"
+      ],
+      "selected_index": 0,
+      "correct": false,
+      "correct_margin": -1.7870969772338867,
+      "short_answer": {
+        "completion": " library and the library. She was a",
+        "parsed_answer": "library and the library",
+        "correct": false
+      }
+    },
+    {
+      "id": "rain-plan",
+      "category": "reading",
+      "difficulty": "medium",
+      "prompt": "Devin said he would take the bus unless the rain stopped. The rain continued. Devin planned to take the",
+      "choices": [
+        {
+          "text": " bus",
+          "mean_log_probability": -0.12066829204559326
+        },
+        {
+          "text": " train",
+          "mean_log_probability": -4.807695388793945
+        }
+      ],
+      "correct_index": 0,
+      "selected_index": 0,
+      "correct": true,
+      "correct_margin": 4.687027096748352,
+      "short_answer": {
+        "completion": " bus to the city of San Francisco.",
+        "parsed_answer": "bus to the city of san francisco",
+        "correct": false
+      }
+    },
+    {
+      "id": "ticket-availability",
+      "category": "reading",
+      "difficulty": "medium",
+      "prompt": "By noon there were no tickets left. Kai arrived at 1 p.m. When Kai arrived, the event was",
+      "choices": [
+        {
+          "text": " still selling tickets",
+          "mean_log_probability": -6.106601238250732
+        },
+        {
+          "text": " sold out",
+          "mean_log_probability": -6.556423187255859
+        }
+      ],
+      "correct_index": 1,
+      "selected_index": 0,
+      "correct": false,
+      "correct_margin": -0.44982194900512695,
+      "short_answer": {
+        "completion": " over.\nThe event was a great",
+        "parsed_answer": "over",
+        "correct": false
+      }
+    }
+  ],
+  "free_form": [
+    {
+      "id": "earth-orbit",
+      "prompt": "The Earth orbits around the",
+      "completion": " Sun once every tenth of the year 32. While the Moon orbits the Earth 4.5 times every second, the Moon is 5 times the speed of light.",
+      "generated_tokens": 36
+    },
+    {
+      "id": "photosynthesis",
+      "prompt": "Photosynthesis is the process by which plants",
+      "completion": " convert to a process that produces energy when the product is utilized. Plants convert most of that energy when they use the energy to produce energy. The energy from the plants is then converted",
+      "generated_tokens": 36
+    },
+    {
+      "id": "moon-phases",
+      "prompt": "The Moon appears to change shape over the course of a month because",
+      "completion": " of increasing sunspots. The Moon rises to the west and rises again to the east as seen at the beginning of the month. The Moon is also called the Earth's shadow.",
+      "generated_tokens": 36
+    },
+    {
+      "id": "make-tea",
+      "prompt": "To make a cup of tea, first",
+      "completion": " you just have to make a cup of coffee. The opposite is also true of coffee: coffee makes a lot of energy, making it a good source of energy to make tea.",
+      "generated_tokens": 36
+    }
+  ],
+  "short_answer": {
+    "max_new_tokens": 8
+  },
+  "expansion_summary": {
+    "original": {
+      "correct": 5,
+      "total": 8
+    },
+    "by_category": {
+      "arithmetic": {
+        "choice_correct": 6,
+        "generated_correct": 0,
+        "total": 8
+      },
+      "logic": {
+        "choice_correct": 5,
+        "generated_correct": 0,
+        "total": 8
+      },
+      "facts": {
+        "choice_correct": 6,
+        "generated_correct": 0,
+        "total": 8
+      },
+      "reading": {
+        "choice_correct": 6,
+        "generated_correct": 0,
+        "total": 8
+      }
+    },
+    "by_difficulty": {
+      "easy": {
+        "choice_correct": 13,
+        "generated_correct": 0,
+        "total": 16
+      },
+      "medium": {
+        "choice_correct": 10,
+        "generated_correct": 0,
+        "total": 16
+      }
+    },
+    "choice_correct": 23,
+    "generated_correct": 0,
+    "total": 32
+  }
+}
